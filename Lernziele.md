@@ -1,4 +1,4 @@
-# Web: Interaction, e-book, Interaktion App 			
+# Web	
 140 Lektionen
 
 ## Umfeld
